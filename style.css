@@ -1,0 +1,62 @@
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background: #0f172a; /* Dark blue */
+    color: #e5e7eb;
+    line-height: 1.6;
+}
+
+/* Layout */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #38bdf8;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #cbd5f5;
+    margin-top: 10px;
+}
+
+/* Section Styling */
+section {
+    background: #020617;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.08);
+}
+
+section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #7dd3fc;
+    border-bottom: 2px solid #1e293b;
+    padding-bottom: 8px;
+}
+
+/* About */
+.about p {
+    font-size: 1.05rem;
+    color: #e2e8f0;
+}
+
+/* Skills*
